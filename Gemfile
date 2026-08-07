@@ -25,7 +25,7 @@ end
 
 # Needed for linting
 group :development, :lint do
-  gem 'rubocop', '~> 1.88'
+  gem 'rubocop', '~> 1.89'
 end
 
 # Needed for documentation
