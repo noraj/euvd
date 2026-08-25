@@ -20,7 +20,7 @@ group :development, :test do
   gem 'rake', '~> 13.0'
   gem 'rspec', '~> 3.12'
   gem 'simplecov', '~> 0.22'
-  gem 'webmock', '~> 3.19'
+  gem 'webmock', '~> 3.26'
 end
 
 # Needed for linting
